@@ -1,5 +1,3 @@
-### CLOC (OpenCL-like Open Compiler)
-
 ### Introduction ###
 
 CLOC is a script which helps developers to easily take advantage of HSA accelerators (like GPUs) by writing the host code (running on CPU device) and kernel (running on HSA accelerator device). To keep things simple, we have taken OpenCL-like language to write the kernel and compile into HSAIL/BRIG. This can be loaded and launched on the device using the host program. This is an effort to encourage developers to write simple applications which can show the power of HSA features on AMD platforms.
@@ -20,13 +18,19 @@ This can be downloaded from https://github.com/HSAFoundation/CLOC
 
 Let us consider an example:
 
-Let us say we have to write a HSA program using CLOC and host CPP program, to compute squares of array of numbers. Since the square of each number can be computed independently by individual GPU thread, this is a classic case where we can utilize the power of GPU compute.
+Let us say we have to write a HSA program using CLOC and host CPP program, to compute sum of two vectors of numbers. This operation is inherently parallel, where addition of corresponding vector elements can be added in parallel, by individual GPU thread. This is a classic case where we can utilize the power of GPU compute.
 
+** The kernel code **
 The first step is to write the kernel using OpenCL. This would be
 
-`__kernel void test(__global int *a, __global int *b) {
+`kernel void test(global int *a, global int *b, global int *sum) {
   int id = get_global_id(0);
-  b[id] = a[id];
-}`
+  sum[id] = a[id] + b[id];
+}
+`
 
+As we can see the above kernel just adds the elements of two input vectors and puts the sum into another vector. The host would create these three vectors and pass the pointers into this kernel. This kernel computes the sum of the vectors.
+
+** Host Program **
+Let us look at the host side of this program. The host program has to 
 
