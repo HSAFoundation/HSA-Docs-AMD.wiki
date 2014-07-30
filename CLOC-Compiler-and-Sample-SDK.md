@@ -4,7 +4,7 @@ CLOC is a script which helps developers to easily take advantage of HSA accelera
 
 HSA Foundation has released the CLOC tool (along with required binaries to build the HSAIL/BRIG files from kernels) along with samples. 
 
-### How to use the CLOC utility to run complete HSA programs
+### CLOC utility to run complete HSA programs
 
 To build a complete HSA program using CLOC tool, you have to follow the following steps:
 
@@ -20,7 +20,8 @@ Let us consider an example:
 
 Let us say we have to write a HSA program using CLOC and host CPP program, to compute sum of two vectors of numbers. This operation is inherently parallel, where addition of corresponding vector elements can be added in parallel, by individual GPU thread. This is a classic case where we can utilize the power of GPU compute.
 
-**The kernel code**
+**The kernel code:**
+
 The first step is to write the kernel using OpenCL. This would be
 
 `kernel void test(global int *a, global int *b, global int *sum) {
@@ -31,6 +32,7 @@ The first step is to write the kernel using OpenCL. This would be
 
 As we can see the above kernel just adds the elements of two input vectors and puts the sum into another vector. The host would create these three vectors and pass the pointers into this kernel. This kernel computes the sum of the vectors.
 
-**Host Program**
+**Host Program:**
+
 Let us look at the host side of this program. The host program has to 
 
