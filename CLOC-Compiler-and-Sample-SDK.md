@@ -35,7 +35,7 @@ As we can see the above kernel just adds the elements of two input vectors and p
 We can use the CLOC utility on this kernel to create the HSAIL/BRIG format.
 
 **amd@msdnkv69:~/CLOC/CLOC/example/vector_copy$ ./cloc -p ~/Prakash/BenTest/bin/D2/ -hsail vector_copy.cl**
-**Info:  Version:        0.6**
+\n**Info:  Version:        0.6**
 **Info:  OpenCL file:    /home/amd/CLOC/CLOC/example/vector_copy/vector_copy.cl**
 **Info:  Output file:    /home/amd/CLOC/CLOC/example/vector_copy/vector_copy.hsail**
 **Info:  Run date:       Wed Jul 30 16:29:48 IST 2014**
