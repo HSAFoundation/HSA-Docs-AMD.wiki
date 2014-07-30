@@ -28,6 +28,7 @@ Compiler/Language developers should look here for the HSAIL Compiler Writers SDK
 
 Programmers should look at the 
 * [CL Offline Compiler (CLOC) Project and examples](https://github.com/HSAFoundation/HSA-docs/wiki/CLOC-Compiler-and-Sample-SDK)
+* [Compiler Writer SDK](https://github.com/HSAFoundation/HSA-docs/wiki/Compiler-Writer-SDK)
 * OKRA Runtime
 * HSAIL Assembler and Disassembler
 
