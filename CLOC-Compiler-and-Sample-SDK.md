@@ -67,4 +67,35 @@ Let us look at the host side of this program. We will show this example by using
         OkraContext::Kernel *kernel = context->createKernel(vcopySource, "&run");
         if (kernel == NULL) {cout << "...unable to create kernel\n"; exit(-1);}
 
+3. Create and register the vectors that are to be used for computing the vector additions:
 
+        context->registerArrayMemory(vecA, NUMELEMENTS * sizeof(float));       
+        context->registerArrayMemory(vecB,  NUMELEMENTS * sizeof(float));
+        context->registerArrayMemory(vecS,  NUMELEMENTS * sizeof(float));  
+
+4. Set the arguments to the kernel. We need to set the pointers of three arrays in the same order as in the kernel:
+        kernel->clearArgs();
+        kernel->pushPointerArg(vecA);
+        kernel->pushPointerArg(vecB);
+        kernel->pushPointerArg(vecS);
+
+5. Set the "NDRange" of the kernel using global and local dimensions of the kernel execution
+
+
+        size_t globalDims[] = {NUMELEMENTS};  
+        size_t localDims[] = {NUMELEMENTS};
+        kernel->setLaunchAttributes(1, globalDims, localDims);  // 1 dimension
+
+6. Dispatch the kernel synchronously to the device and wait for the device to complete execution
+
+           kernel->dispatchKernelWaitComplete();
+
+7. Finally, check for the results from the kernel execution
+
+The complete C++ program for this sample can be seen in the SDK supplied along with this CLOC utility.
+
+### Things to note:
+
+This CLOC utility is to just illustrate the usage of HSA programs using OpenCL-like language to write the kernels. This also shows the fact that HSA is a standalone stack and does not need the support of any other language runtime (like OpenCL runtime etc). All it needs is to compile the kernel source into HSAIL program. If we can write the HSAIL program directly by hand, then we do not need the device compiler too. 
+
+However, this simple utility cannot address all features of OpenCL language. Some of such features are handling images, global offsets, global variables etc, which need language runtime support like OpenCL RT.
