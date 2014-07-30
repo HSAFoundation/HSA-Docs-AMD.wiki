@@ -24,10 +24,11 @@ Let us say we have to write a HSA program using CLOC and host CPP program, to co
 
 The first step is to write the kernel using OpenCL. This would be
 
-`kernel void test(global int *a, global int *b, global int *sum) {  
-  int id = get_global_id(0);  
-  sum[id] = a[id] + b[id];   
-}  
+`kernel void test(global int *a, global int *b, global int *sum)   
+{    
+  int id = get_global_id(0);   
+  sum[id] = a[id] + b[id];    
+}   
 `
 
 As we can see the above kernel just adds the elements of two input vectors and puts the sum into another vector. The host would create these three vectors and pass the pointers into this kernel. This kernel computes the sum of the vectors. 
@@ -58,5 +59,12 @@ Let us look at the host side of this program. We will show this example by using
         OkraContext *context = OkraContext::Create();
         if (context == NULL) {cout << "...unable to create context\n"; exit(-1);}
 
-2. 
+2. Create the "kernel" from the HSAIL source that we generated in the previous section by 
+
+        string sourceFileName = "vector_copy.hsail";
+        char* vcopySource = buildStringFromSourceFile(sourceFileName);
+
+        OkraContext::Kernel *kernel = context->createKernel(vcopySource, "&run");
+        if (kernel == NULL) {cout << "...unable to create kernel\n"; exit(-1);}
+
 
