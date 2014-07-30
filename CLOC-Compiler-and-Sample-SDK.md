@@ -34,18 +34,18 @@ As we can see the above kernel just adds the elements of two input vectors and p
 
 We can use the CLOC utility on this kernel to create the HSAIL/BRIG format.
 
-amd@msdnkv69:~/CLOC/CLOC/example/vector_copy$ ./cloc -p ~/Prakash/BenTest/bin/D2/ -hsail vector_copy.cl
-#Info:  Version:        0.6
-#Info:  OpenCL file:    /home/amd/CLOC/CLOC/example/vector_copy/vector_copy.cl
-#Info:  Output file:    /home/amd/CLOC/CLOC/example/vector_copy/vector_copy.hsail
-#Info:  Run date:       Wed Jul 30 16:29:48 IST 2014
-#Info:  Compile(clc)    cl --> bc ...
-#Info:  Disassmbl(llvm-as)      bc --> ll ...
-#Info:  Link(llvm-link) bc --> lnkd.bc ...
-#Info:  Optimize(opt)   lnkd.bc --> opt.bc ...
-#Info:  llc arch=hsail  opt.bc --> brig ...
-#Info:  hsailasm        brig --> vector_copy.hsail ...
-#Info:  Done
+**amd@msdnkv69:~/CLOC/CLOC/example/vector_copy$ ./cloc -p ~/Prakash/BenTest/bin/D2/ -hsail vector_copy.cl**
+**Info:  Version:        0.6**
+**Info:  OpenCL file:    /home/amd/CLOC/CLOC/example/vector_copy/vector_copy.cl**
+**Info:  Output file:    /home/amd/CLOC/CLOC/example/vector_copy/vector_copy.hsail**
+**Info:  Run date:       Wed Jul 30 16:29:48 IST 2014**
+**Info:  Compile(clc)    cl --> bc ...**
+**Info:  Disassmbl(llvm-as)      bc --> ll ...**
+**Info:  Link(llvm-link) bc --> lnkd.bc ...**
+**Info:  Optimize(opt)   lnkd.bc --> opt.bc ...**
+**Info:  llc arch=hsail  opt.bc --> brig ...**
+**Info:  hsailasm        brig --> vector_copy.hsail ...**
+**Info:  Done**
 
 Now, we have the HSAIL program for this kernel, which can be used in the host side.
 
