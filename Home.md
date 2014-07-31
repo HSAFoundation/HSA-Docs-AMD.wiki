@@ -9,15 +9,15 @@ The group is building a heterogeneous compute software ecosystem built on open, 
 The HSA Foundation recently ratified and released 3 specifications:
 
 1. **HSA Platform System Architecture Specification**: Defines the requirements for shared virtual memory, platform coherency, signaling, queuing mechanics and packet formats, context switching, and the HSA memory model.
-2. **HSA Programmer’s Reference Manual: HSAIL Virtual ISA and Programming Model, Compiler Writer’s Guide, and Object Format (BRIG)**: Defines the "HSAIL" compiler intermediate language. 
-3. **HSA Runtime Programmer’s Reference Manual**: Defines the APIs in the HSA Runtime used for initialization and device discovery, queue creation, memory management, and more.
-All specifications are at the "1.0 Provisional" Level and are available from the HSA Foundation web site here (http://www.hsafoundation.com/standards/)
+2. **HSA Programmer’s Reference Manual**: Contains the HSAIL Virtual ISA and Programming Model, Compiler Writer’s Guide, and **BRIG** (the "HSAIL" compiler intermediate language) object format. 
+3. **HSA Runtime Programmer’s Reference Manual**: Defines the APIs in the HSA Runtime used for tasks cuh as initialization and device discovery, queue creation, and memory management.
+These specifications are at the "1.0 Provisional" Level and are available from the HSA Foundation web site here (http://www.hsafoundation.com/standards/)
 
 ### Initial Implementation
-This project provides an initial implementation of the HSA specifications, running on AMD "Kaveri" silicon.  The implementation includes a Linux kernel and associated kernel-level drivers, HSA runtime, and HSAIL finalizer.  Additionally the project includes a reference LLVM-based compiler which generates HSAIL, and can be used as a baseline implementation to add additional languages that support HSAIL-based compute.  Finally, this project includes tools for assembling/disassembling HSAIL, for compiling OpenCL kernels into HSAIL, and an approachable runtime layer called "OKRA" designed to minimize the time required to get started with HSA.
+The project provides an initial implementation of the HSA specifications on the AMD "Kaveri" silicon.  The implementation includes a Linux kernel and associated kernel-level drivers, the HSA runtime, and the HSAIL finalizer.  The project includes a reference LLVM-based compiler which generates HSAIL and can extended to add additional languages that support HSAIL-based compute.  The project also includes tools for assembling and disassembling HSAIL and for compiling OpenCL kernels into HSAIL.  Finally, the project includes an approachable runtime layer called "OKRA" designed to minimize the time required to get started with HSA.
 
 ### Who should use this project?
-The project is targeted towards:
+The project is aimed at:
 * Compiler and language developers who want to add parallel acceleration to a high-level language.
 * Programmers who want to leverage features of HSA such as shared-virtual-memory, platform atomics, user-level queues, and signals.
 
