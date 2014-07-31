@@ -1,28 +1,25 @@
 ### Introduction ###
 
-CLOC is a script which helps developers to easily take advantage of HSA accelerators (like GPUs) by writing the host code (running on CPU device) and kernel (running on HSA accelerator device). To keep things simple, we have taken OpenCL-like language to write the kernel and compile into HSAIL/BRIG. This can be loaded and launched on the device using the host program. This is an effort to encourage developers to write simple applications which can show the power of HSA features on AMD platforms.
+CLOC is a script that helps developers to easily take advantage of HSA accelerators (like GPUs) by writing the host code (running on CPU device) and kernel (running on HSA accelerator device). To keep things simple, we have taken OpenCL-like language to write the kernel and compile into HSAIL/BRIG. This can be loaded and launched on the device using the host program. This is an effort to encourage developers to write simple applications which can show the power of HSA features on AMD platforms.
 
 HSA Foundation has released the CLOC tool (along with required binaries to build the HSAIL/BRIG files from kernels) along with samples. 
 
 ### CLOC utility to run complete HSA programs
 
-To build a complete HSA program using CLOC tool, you have to follow the following steps:
+To build a complete HSA program using the CLOC tool, perform the following steps:
 
-1. Download the CLOC utility from the HSA Foundation web site - GITHUB. You can download this from
-This can be downloaded from https://github.com/HSAFoundation/CLOC
+1. Download the CLOC utility from the HSA Foundation web site - GITHUB: https://github.com/HSAFoundation/CLOC
 2. Write the host program using C++ and using the HSAIL Runtime APIs directly to create the kernel, setting the parameters and launching the kernel. You can use the OKRA interface to HSAIL RT (a layer over HSAIL RT) to  abstract out the lower level details of HSAIL RT APIs. The OKRA interface can be downloaded at https://github.com/HSAFoundation/Okra-Interface-to-HSA-Device
 3. Create the kernel HSAIL/BRIG using the CLOC script
 4. Build the host program using native C++ compiler (GCC). Link the OKRA runtime library.
 
 ### An Example 
 
-Let us consider an example:
-
-Let us say we have to write a HSA program using CLOC and host CPP program, to compute sum of two vectors of numbers. This operation is inherently parallel, where addition of corresponding vector elements can be added in parallel, by individual GPU thread. This is a classic case where we can utilize the power of GPU compute.
+Suppose you wish to write an HSA program using CLOC and host CPP program to compute sum of two vectors of numbers. This operation is inherently parallel: the addition of corresponding vector elements can be performed in parallel by individual GPU threads. This is a classic case in which the power of GPU compute can be utilized.
 
 **The kernel code:**
 
-The first step is to write the kernel using OpenCL. This would be
+The first step is to write the kernel using OpenCL. This would be:
 
 `kernel void test(global int *a, global int *b, global int *sum)   
 {    
@@ -96,6 +93,6 @@ The complete C++ program for this sample can be seen in the SDK supplied along w
 
 ### Things to note:
 
-This CLOC utility is to just illustrate the usage of HSA programs using OpenCL-like language to write the kernels. This also shows the fact that HSA is a standalone stack and does not need the support of any other language runtime (like OpenCL runtime etc). All it needs is to compile the kernel source into HSAIL program. If we can write the HSAIL program directly by hand, then we do not need the device compiler too. 
+This CLOC utility just illustrates the usage of HSA programs using OpenCL-like language to write the kernels. It also demonstrates that HSA is a standalone stack and does not require the runtime of any other language runtime (such as OpenCL runtime). One only needs to compile the kernel source into an HSAIL program. If one can write the HSAIL program directly, then one does not even need the device compiler.
 
-However, this simple utility cannot address all features of OpenCL language. Some of such features are handling images, global offsets, global variables etc, which need language runtime support like OpenCL RT.
+However, this simple utility cannot address all the features of OpenCL, such as handling images, global offsets, and global variables.  Supporting these features requires the OpenCL run-time.
