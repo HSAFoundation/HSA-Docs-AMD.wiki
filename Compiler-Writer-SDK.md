@@ -11,3 +11,11 @@ The first part of any compiler for any chosen language is to have a front-end, w
 This SDK has one HSAIL backend, LLVM-HSAIL code generator. This can be downloaded from https://github.com/HSAFoundation/LLVM-to-HSAIL-Test-Compiler. This is based on LLVM 3.2 compiler. AMD has provided the HSAIL target code generator along with a few changes in the LLVM core directories. This is built, tested on Linux (Ubuntu 3.14) with some of the test files given along with this drop. Note that this has basic skeletal code generator without any AMD specific optimizations. It is expected that user would write their own optimization necessary for better HSAIL code generator.
 
 There is one "tests" directory which has some test cases (kernel source files). There is a script which uses the given CLANG based front-end (CLC2) and generates the LLVMIR. LLVM optimizer optimizes the IR (at O3). The HSAIL code generator generates the required BRIG/HSAIL files. The assembler/disassembler can be downloaded and built from HSAIL-tools on the GITHUB.
+
+### Things to be noted:
+
+The code generator given is basic HSAIL code generator only. The language may have language RT specific information (metadata) which may have to generated along with this HSAIL. Some of the RTI (Runtime Info) generated in this code generator (in RTI blocks) was used for OpenCL RT, but similar info could be added for language specific needs. 
+
+This code generator does not add any implicit arguments for kernel arguments (for handling global offsets etc). This could be added by the compiler too.
+
+This code generator is compatible with HSAIL 1.0P spec and generates the code accordingly. This is tested to work with HSAIL tools (libHSAIL, HSAIL assembler/disassembler) provided on the Foundation GITHUB.
