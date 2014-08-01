@@ -4,7 +4,7 @@
 
 This page gives relevant information about the Compiler Writer SDK, on how to use them, what is expected out of this and some of the current limitations. Using the information on this page, compiler writers can implement a compiler for languages of their choice (example, C++AMP, Python, OpenMP etc). They can, for example, write a new compiler for C++AMP by using this reference implementation.
 
-### Parts of this SDK:
+### Pieces of this SDK:
 
 The first part of any compiler for any chosen language is to have a front-end, which parses the high level source and emits high-level IR. Some of the de-facto standard IRs are GIMPLE (GCC) and LLVMIR (LLVM compilers). The SDK given here works only with LLVM IR, since it has become very popular with compiler writers for accelerator devices. Though the SDK has a CLANG based front-end to generate LLVMIR from the high level source, it is expected that the compiler writer has some way of generating the LLVMIR to use the SDK given here.
 
