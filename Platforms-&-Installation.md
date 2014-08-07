@@ -26,6 +26,6 @@ Use the dmidecode command with the -s option and the key to determine the approp
 
 ## Installation Overview
 
-Checking System BIOS version sudo dmidecode -s bios-version - should be 0904 or greater
+Before installation, please check the platform characteristics to determine if the target platform is a valid HSA platform.
 
 ## Installation FAQ
