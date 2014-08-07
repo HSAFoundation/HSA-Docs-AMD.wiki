@@ -22,7 +22,7 @@ The following platforms should support AMD's HSA software stack. Target versions
 
 *Note that some System BIOS versions may not support HSA topology information, and will not support HSA device detection.
 
-Use the dmidecode command with the -s option and the key to determine the appropriate platform characteristic. For example 'dmidecode -s bios-version' will display the current system bios.
+Use the dmidecode command with the -s option and the appropriate key to determine the targeted platform characteristic. For example 'dmidecode -s bios-version' will display the current system bios.
 
 In addition to the above requirements, no discrete GPU can be installed in the system.
 
