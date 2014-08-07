@@ -1,4 +1,4 @@
-# Target Platforms
+## Target Platforms
 
 The following platforms should support AMD's HSA software stack, but have not undergone platform verification.
 
@@ -11,7 +11,7 @@ The following platforms should support AMD's HSA software stack, but have not un
 
 *Note that some System BIOS versions may not support HSA topology information, and will not support HSA device detection.
 
-# Tested Platform
+## Tested Platform
 
 The following platform was tested extensively with AMD's HSA software stack.
 
@@ -22,7 +22,7 @@ The following platform was tested extensively with AMD's HSA software stack.
 <tr><td>Operating System:</td><td>Ubuntu 14.04 (Trusty Tahr)</td></tr>
 </table>
 
-# Checking Platform characteristics
+## Checking Platform characteristics
 
 
 
