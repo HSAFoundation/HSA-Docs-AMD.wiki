@@ -30,5 +30,6 @@ Installation of the HSA software stack on a target platform consists of the foll
 
 1. Check the platform characteristics to determine if the target platform is a valid HSA platform.
 2. Install and configure the kernel supporting the Linux HSA drivers and image. Instructions can be found [here](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD#installing-and-configuring-the-kernel).
+3. After rebooting the system, obtain the [HSAIL Runtime](https://github.com/HSAFoundation/HSAIL-Runtime.git).
 
 ## Installation FAQ
