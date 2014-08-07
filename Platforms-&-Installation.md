@@ -3,10 +3,10 @@
 The following platforms should support AMD's HSA software stack, but have not undergone platform verification.
 
 <table>
+<tr><td>Operating System:</td><td>Ubuntu 14.04 (Trusty Tahr)</td></tr>
 <tr><td>Mother board:</td><td>Any ASUS A88X with FM2+ socket</td></tr>
 <tr><td>APU :</td><td>Any AMD 7000 series APU</td></tr>
 <tr><td>System BIOS:</td><td>Latest version available*</td></tr>
-<tr><td>Operating System:</td><td>Ubuntu 14.04 (Trusty Tahr)</td></tr>
 </table>
 
 *Note that some System BIOS versions may not support HSA topology information, and will not support HSA device detection.
@@ -16,14 +16,13 @@ The following platforms should support AMD's HSA software stack, but have not un
 The following platform was tested extensively with AMD's HSA software stack.
 
 <table>
+<tr><td>Operating System:</td><td>Ubuntu 14.04 (Trusty Tahr)</td></tr>
 <tr><td>Mother board:</td><td>ASUS A88X-PRO with FM2+ socket</td></tr>
 <tr><td>APU :</td><td> AMD A10-7850 APU with Radeon(TM) R7 Graphics</td></tr>
 <tr><td>System BIOS:</td><td> 0904 or greater</td></tr>
-<tr><td>Operating System:</td><td>Ubuntu 14.04 (Trusty Tahr)</td></tr>
 </table>
 
-## Checking Platform characteristics
-
+## Checking Important Platform Characteristics
 
 
 ## Installation Overview
