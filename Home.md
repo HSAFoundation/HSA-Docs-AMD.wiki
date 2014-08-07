@@ -24,7 +24,7 @@ The project is aimed at:
 ### Next steps:
 For an overall view of the different components of the project, see the ["Bill-of-Materials"](https://github.com/HSAFoundation/HSA-docs/wiki/Bill-of-Materials).
 
-For information regarding target platforms and installation instructions for the HSA drivers and user-mode libraries, see "Platforms & Intallation"
+For information regarding target platforms and installation instructions for the HSA drivers and user-mode libraries, see ["HSA Platforms & Installation"](https://github.com/HSAFoundation/HSA-docs/wiki/HSA-Platforms-&-Installation).
 
 Compiler/Language developers should look here for the HSAIL Compiler Writers SDK here.
 
