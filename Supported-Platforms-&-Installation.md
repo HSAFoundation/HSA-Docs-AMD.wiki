@@ -10,6 +10,9 @@
 *Note that some System BIOS versions may not support HSA topology information, and will not support HSA device detection.
 
 ## Tested Platform
+
+The following platform was tested extensively with AMD's HSA software stack.
+
 <table>
 <tr><td>Mother board:</td><td>ASUS A88X-PRO with FM2+ socket</td></tr>
 <tr><td>APU :</td><td> AMD A10-7850 APU with Radeon(TM) R7 Graphics</td></tr>
