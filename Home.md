@@ -22,7 +22,9 @@ The project is aimed at:
 * Programmers who want to leverage features of HSA such as shared-virtual-memory, platform atomics, user-level queues, and signals.
 
 ### Next steps:
-For an overall view of the different components of the project, see the "Bill-of-Materials" here.
+For an overall view of the different components of the project, see the ["Bill-of-Materials"](https://github.com/HSAFoundation/HSA-docs/wiki/Bill-of-Materials).
+
+For information regarding target platforms and installation instructions for the HSA drivers and user-mode libraries, see "Platforms & Intallation"
 
 Compiler/Language developers should look here for the HSAIL Compiler Writers SDK here.
 
