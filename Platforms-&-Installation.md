@@ -24,4 +24,6 @@ The following platform was tested extensively with AMD's HSA software stack.
 
 ## Installation Overview
 
+Checking System BIOS version sudo dmidecode -s bios-version - should be 0904 or greater
+
 ## Installation FAQ
