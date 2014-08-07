@@ -7,16 +7,16 @@ The following platforms should support AMD's HSA software stack, but have not un
 <td>Characteristic</td><td>Target Version</td><td>Tested Version</td><td>Detection</td>
 </tr>
 <tr>
-<td>Operating System</td><td>Ubuntu 14.04 (Trusty Tahr)</td><td>Ubuntu 14.04 (Trusty Tahr)</td><td>
+<td>Operating System</td><td>Ubuntu 14.04 (Trusty Tahr)</td><td>Ubuntu 14.04 (Trusty Tahr)</td><td></td>
 </tr>
 <tr>
-<td>Mother board</td><td>Any ASUS A88X with FM2+ socket</td><td>ASUS A88X-PRO with FM2+ socket</td><td></td>
+<td>Mother board</td><td>Any ASUS A88X with FM2+ socket</td><td>ASUS A88X-PRO with FM2+ socket</td><td>dmidecode -s baseboard-product-name</td>
 </tr>
 <tr>
-<td>APU </td><td>Any AMD 7000 series APU</td><td> AMD A10-7850 APU with Radeon(TM) R7 Graphics</td><td></td>
+<td>APU </td><td>Any AMD 7000 series APU</td><td> AMD A10-7850 APU with Radeon(TM) R7 Graphics</td><td>dmidecode -s processor-version</td>
 </tr>
 <tr>
-<td>System BIOS</td><td>Latest version available*</td><td> 0904 or greater</td><td></td>
+<td>System BIOS</td><td>Latest version available*</td><td> 0904 or greater</td><td>dmidecode -s bios-version</td>
 </tr>
 </table>
 
