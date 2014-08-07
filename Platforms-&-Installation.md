@@ -1,6 +1,6 @@
 ## Target Platforms
 
-The following platforms should support AMD's HSA software stack, but have not undergone platform verification.
+The following platforms should support AMD's HSA software stack. Target versions have not undergone platform verification, but extensive testing of the HSA software stack has been performed on the Tested Version.
 
 <table>
 <tr>
