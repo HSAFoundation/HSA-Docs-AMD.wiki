@@ -1,5 +1,7 @@
-## Supported Platforms
+## Target Platforms
+
 The following platforms should support AMD's HSA software stack, but have not undergone platform verification.
+
 <table>
 <tr><td>Mother board:</td><td>Any ASUS A88X with FM2+ socket</td></tr>
 <tr><td>APU :</td><td>Any AMD 7000 series APU</td></tr>
