@@ -26,6 +26,9 @@ Use the dmidecode command with the -s option and the key to determine the approp
 
 ## Installation Overview
 
-Before installation, please check the platform characteristics to determine if the target platform is a valid HSA platform.
+Installation of the HSA software stack on a target platform consists of the following steps:
+
+1. Check the platform characteristics to determine if the target platform is a valid HSA platform.
+2. Install and configure the kernel supporting the Linux HSA drivers and image. Instructions can be found [here](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD#installing-and-configuring-the-kernel).
 
 ## Installation FAQ
