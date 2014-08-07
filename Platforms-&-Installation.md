@@ -32,7 +32,7 @@ Installation of the HSA software stack on a target platform consists of the foll
 
 1. Check the target platform's characteristics to determine if the target platform is a valid HSA platform.
 2. Enable IOMMU in the system BIOS settings. This can usually be found in the **Advanced\ CPU Configuration > IOMMU** field of the UEFI BIOS Utility.
-3. Install and configure the kernel supporting the Linux HSA drivers and image, available in the [Linux-HSA-Drivers-And-Images-AMD](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD) repository. Installation & configuration instructions can be found in the projects [README](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD#installing-and-configuring-the-kernel). Be sure to verify driver installation by running the kfd_check_installation.sh script, available in the package.
+3. Install and configure the kernel supporting the Linux HSA drivers and image, available in the [Linux-HSA-Drivers-And-Images-AMD](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD) repository. Installation and configuration instructions can be found in the projects [README](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD#installing-and-configuring-the-kernel). Be sure to verify driver installation by running the kfd_check_installation.sh script, available in the package.
 4. After rebooting the system, obtain the [HSAIL Runtime](https://github.com/HSAFoundation/HSAIL-Runtime.git) and go through the instructions on verifying a HSA software stack installation.
 
 ## Installation FAQ
