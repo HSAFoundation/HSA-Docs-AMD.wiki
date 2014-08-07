@@ -24,11 +24,14 @@ The following platforms should support AMD's HSA software stack, but have not un
 
 Use the dmidecode command with the -s option and the key to determine the appropriate platform characteristic. For example 'dmidecode -s bios-version' will display the current system bios.
 
+In addition to the above requirements, no discrete GPU can be installed in the system.
+
 ## Installation Overview
 
 Installation of the HSA software stack on a target platform consists of the following steps:
 
 1. Check the platform characteristics to determine if the target platform is a valid HSA platform.
+2. Enable IOMMU in the system BIOS settings.
 2. Install and configure the kernel supporting the Linux HSA drivers and image. Instructions can be found [here](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD#installing-and-configuring-the-kernel).
 3. After rebooting the system, obtain the [HSAIL Runtime](https://github.com/HSAFoundation/HSAIL-Runtime.git) and go through the instructions on verifying a HSA software stack installation.
 
