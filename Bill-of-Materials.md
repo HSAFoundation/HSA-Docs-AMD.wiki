@@ -1,6 +1,6 @@
 _**Driver Software (for AMD Kaveri APU)**_
 * [HSA Kernel Drivers](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD)
-* [HSAIL Runtime](https://github.com/HSAFoundation/HSAIL-Runtime/wiki)
+* [HSAIL Runtime](https://github.com/HSAFoundation/HSAIL-Runtime)
 
 _**LLVM->HSAIL Reference Compiler**_
 * [LLVM HSAIL Compiler](TBD) : HSAIL code generator for the popular LLVM compiler infrastructure.
