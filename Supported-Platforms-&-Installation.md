@@ -2,7 +2,7 @@
 
 <table>
 <tr><td>Mother board:</td><td>Any ASUS A88X with FM2+ socket</td></tr>
-<tr><td>APU :</td><td> Any AMD APU with Radeon(TM) R7 Graphics</td></tr>
+<tr><td>APU :</td><td> Any AMD 7000 series APU</td></tr>
 <tr><td>System BIOS:</td><td>Latest version available</td></tr>
 <tr><td>Operating System:</td><td>Ubuntu 14.04 (Trusty Tahr)</td></tr>
 </table>
