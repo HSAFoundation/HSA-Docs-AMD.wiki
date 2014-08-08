@@ -111,10 +111,10 @@ It has the kernel:
       `C[i*P+j] += A[i*N+k] * B[k*P+j];`
 `}`
 
-The above kernel computes the product of two matrices A (dimension MxN) and B (dimension NXP) and puts the result in matrix C (dimension MXP). The above kernel for a workitem, computes one element of 
+The above kernel computes the product of two matrices A (dimension MxN) and B (dimension NXP) and puts the result in matrix C (dimension MXP). The above kernel for a workitem, computes one element of the product matrix C[i][j] in parallel. Since each of these elements can be computed independently, all the M*P elements are computed by individual work items. We have created two dimensional NDRANGE for this example with dimensions size MXP. Rest of the host program should be simple enough to understand. This kernel is compiled to HSAIL and loaded by the host program. 
 
 
-### Things to note:
+### Conclusions :
 
 This CLOC utility just illustrates the usage of HSA programs using OpenCL-like language to write the kernels. It also demonstrates that HSA is a standalone stack and does not require the runtime of any other language runtime (such as OpenCL runtime). One only needs to compile the kernel source into an HSAIL program. If one can write the HSAIL program directly, then one does not even need the device compiler.
 
