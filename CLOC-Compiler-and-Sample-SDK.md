@@ -91,6 +91,29 @@ Let us look at the host side of this program. We will show this example by using
 
 The complete C++ program for this sample can be seen in the SDK supplied along with this CLOC utility.
 
+### CLOC samples:
+
+You can also have a look at the samples given in the CLOC repo. There are SIX samples. Each of these samples contain the host CPP file and a CL file (which has the kernel). CPP file uses OKRA interfaces to create the context and launch the kernel. The CLOC utility is used to convert this kernel CL file to HSAIL/BRIG format. The CLOC uses D2 open source compiler downloadable from GITHUB. There are scripts to build the samples and run the same. Let us look at MatMul, matrix multiplication example:
+
+It has the kernel:
+
+ `kernel int matmul(global int *A, global int *B, global int *C, global int *N1, global int *P1) {`
+   `int i = get_global_id(0);`
+   `int j = get_global_id(1);`
+   `int k;`
+   `int P = *P1;`
+   `int N = *N1;`
+
+`// C[i][j]  for given i and j`
+
+   `C[i*P+j] = 0;`
+   `for (k=0;k<N;k++)`
+      `C[i*P+j] += A[i*N+k] * B[k*P+j];`
+`}`
+
+The above kernel computes the product of two matrices A (dimension MxN) and B (dimension NXP) and puts the result in matrix C (dimension MXP). The above kernel for a workitem, computes one element of 
+
+
 ### Things to note:
 
 This CLOC utility just illustrates the usage of HSA programs using OpenCL-like language to write the kernels. It also demonstrates that HSA is a standalone stack and does not require the runtime of any other language runtime (such as OpenCL runtime). One only needs to compile the kernel source into an HSAIL program. If one can write the HSAIL program directly, then one does not even need the device compiler.
