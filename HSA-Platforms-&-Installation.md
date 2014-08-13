@@ -35,5 +35,3 @@ Installation of the HSA software stack on a target platform consists of the foll
 3. Install and configure the kernel supporting the **Linux HSA drivers** and image, available in the [Linux-HSA-Drivers-And-Images-AMD](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD) repository. Installation and configuration instructions can be found in the projects [README](https://github.com/HSAFoundation/Linux-HSA-Drivers-And-Images-AMD#installing-and-configuring-the-kernel). Be sure to verify driver installation by running the kfd_check_installation.sh script, available in the package.
 4. After rebooting the system, obtain the **HSA runtime** and header files from the [HSA-Runtime-AMD](https://github.com/HSAFoundation/HSA-Runtime-AMD.git) repository.
 5. Verify the compatibility of the HSA Runtime and the HSA drivers by running the [vector-copy](https://github.com/HSAFoundation/HSA-Runtime-AMD#running-the-sample---vector_copy) sample provided with the HSA Runtime.
-
-## Installation FAQ
