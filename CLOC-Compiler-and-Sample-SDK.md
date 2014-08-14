@@ -9,6 +9,7 @@ HSA Foundation has released the CLOC tool (along with required binaries to build
 To build a complete HSA program using the CLOC tool, perform the following steps:
 
 1. Download the CLOC utility from the HSA Foundation web site - GITHUB: https://github.com/HSAFoundation/CLOC
+2. Download the open source (https://github.com/HSAFoundation/HSAIL-HLC-Development) compiler which is called by the CLOC to generate HSAIL/BRIG. For samples/example, we have used open source compiler, which we could also use the closed source HSAIL code generator (https://github.com/HSAFoundation/HSAIL-HLC-Stable).
 2. Write the host program using C++ and using the HSAIL Runtime APIs directly to create the kernel, setting the parameters and launching the kernel. You can use the OKRA interface to HSAIL RT (a layer over HSAIL RT) to  abstract out the lower level details of HSAIL RT APIs. The OKRA interface can be downloaded at https://github.com/HSAFoundation/Okra-Interface-to-HSA-Device
 3. Create the kernel HSAIL/BRIG using the CLOC script
 4. Build the host program using native C++ compiler (GCC). Link the OKRA runtime library.
