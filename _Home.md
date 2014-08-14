@@ -22,17 +22,17 @@ The project is aimed at:
 * Programmers who want to leverage features of HSA such as shared-virtual-memory, platform atomics, user-level queues, and signals.
 
 ### Next steps:
-For an overall view of the different components of the project, see the ["Bill-of-Materials"](https://github.com/HSAFoundation/HSA-docs/wiki/Bill-of-Materials).
+For an overall view of the different components of the project, see the list [here] (https://github.com/HSAFoundation/HSA-docs/wiki/Bill-of-Materials).
 
 For information regarding target platforms and installation instructions for the HSA drivers and user-mode libraries, see ["HSA Platforms & Installation"](https://github.com/HSAFoundation/HSA-docs/wiki/HSA-Platforms-&-Installation).
 
-Compiler/Language developers should look here for the HSAIL Compiler Writers SDK here.
+Compiler and programming language developers should investigate the [HSAIL Compiler Writers SDK] (https://github.com/HSAFoundation/HSA-Docs-AMD/wiki/Compiler-Writer-SDK).
 
-Programmers should look at the 
+Programmers interested in developing code that uses HSA features should investigate these projects:  
+* [C++ and C++AMP Project] (https://bitbucket.org/multicoreware/cppamp-driver-ng/wiki/Home)
 * [CL Offline Compiler (CLOC) Project and examples](https://github.com/HSAFoundation/HSA-docs/wiki/CLOC-Compiler-and-Sample-SDK)
-* [Compiler Writer SDK](https://github.com/HSAFoundation/HSA-docs/wiki/Compiler-Writer-SDK)
-* OKRA Runtime
-* HSAIL Assembler and Disassembler
+* [OKRA Runtime] (https://github.com/HSAFoundation/Okra-Interface-to-HSA-Device)
+* [HSAIL Assembler and Disassembler] (https://github.com/HSAFoundation/HSAIL-Tools)
 
 
 
