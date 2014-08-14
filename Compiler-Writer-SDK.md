@@ -14,7 +14,7 @@ The Compiler Writer SDK contains a "tests" directory, which includes some test c
 
 ### Notes:
 
-1. The code generator is a basic HSAIL code generator only. The language may have language RT specific information (metadata) which may have to generated along with this HSAIL. Some of the RTI (Runtime Info) generated in this code generator (in RTI blocks) was used for OpenCL RT, but similar info could be added for language-specific needs. 
+1. The code generator is a basic HSAIL code generator only. The language may have language RT specific information (metadata) which may have to be generated along with this HSAIL. Some of the RTI (Runtime Info) generated in this code generator (in RTI blocks) was used for OpenCL RT, but similar info could be added for language-specific needs. For example, we have to generate metadata for each of the parameters (whether they are local, global, what types of pointers, alignment etc). 
 
 2. The code generator does not add any implicit arguments for kernel arguments (such as for handling global offsets). The compiler can add this.
 
