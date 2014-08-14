@@ -2,7 +2,8 @@ _**HSA Foundation Specifications**_
 * <http://www.hsafoundation.com/standards/>
 
 _***Presentations and Whitepapers***_
-* ISCA Tutorial on HSA (http://www.hsafoundation.com/isca-2014-tutorial-2/)
+* [ISCA Tutorial on HSA] (http://www.hsafoundation.com/isca-2014-tutorial-2/)
+* [Slideshare with many public HSA-related presentations] (http://www.slideshare.net/hsafoundation)
 
 _**Driver Software (for AMD Kaveri APU)**_
 * [HSA Kernel Drivers](https://github.com/HSAFoundation/HSA-Drivers-Linux-AMD)
