@@ -1,6 +1,6 @@
 ## Target Platforms
 
-Target versions have not been verified and are not officially supported, but should support AMD's HSA driver set and user-mode libraries. Extensive testing of the HSA software stack has been performed on the Tested Version.
+Target versions should support AMD's HSA driver set and user-mode libraries, but have not been verified and are not officially supported. Extensive testing of the HSA software stack has been performed on the Tested Version.
 
 <table>
 <tr>
