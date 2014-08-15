@@ -22,10 +22,8 @@ _**Tools**_
 _**Programming Languages**_
 * [C++ and C++AMP](https://bitbucket.org/multicoreware/cppamp-driver-ng/wiki/Home) : Single-source C++ compilers that generate and execute HSAIL.
 * [CLOC](https://github.com/HSAFoundation/CLOC) : CL Offline Compiler.  Compile CL kernels to HSAIL.
-
-_**Programming Languages - Under Development**_
-* [Java / Aparapi] (https://code.google.com/p/aparapi/wiki/SettingUpLinuxHSAMachineForAparapi) : Allows programs written in Java to be accelerated on the GPU.  Aparapi is a Java library that converts Java bytecode to HSAIL.
-* [Java / Sumatra] (https://wiki.openjdk.java.net/display/Sumatra/Main) :  Allows programs written in Java to be accelerated on the GPU. Sumatra is a modified JVM which generates HSAIL.
+* [Java / Aparapi] (https://code.google.com/p/aparapi/wiki/SettingUpLinuxHSAMachineForAparapi) : Allows programs written in Java to be accelerated on the GPU.  Aparapi is a Java library that converts Java bytecode to HSAIL. Aparapi enablement on HSA is on-going.
+* [Java / Sumatra] (https://wiki.openjdk.java.net/display/Sumatra/Main) :  Allows programs written in Java to be accelerated on the GPU. Sumatra is a modified JVM which generates HSAIL. Sumatra enablement on HSA is on-going.
 * OpenMP : Initial GCC-based compiler for generating HSAIL for loops marked with OpenMP pragmas.
 
 _**Simulator**_
