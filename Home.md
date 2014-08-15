@@ -10,7 +10,7 @@ The HSA Foundation recently ratified and released 3 specifications:
 1. **HSA Platform System Architecture Specification**: Defines the requirements for shared virtual memory, platform coherency, signaling, queuing mechanics and packet formats, context switching, and the HSA memory model.
 2. **HSA Programmer’s Reference Manual**: Contains the HSAIL Virtual ISA and Programming Model, Compiler Writer’s Guide, and **BRIG** (the "HSAIL" compiler intermediate language) object format. 
 3. **HSA Runtime Programmer’s Reference Manual**: Defines the APIs in the HSA Runtime used for tasks cuh as initialization and device discovery, queue creation, and memory management.
-These specifications are at the "1.0 Provisional" Level and are available from the HSA Foundation web site here (http://www.hsafoundation.com/standards/)
+These specifications are at the "1.0 Provisional" Level and are available from the HSA Foundation web site here (http://www.hsafoundation.com/standards/).
 
 ### Initial Implementation
 The project provides an initial implementation of the HSA specifications on the AMD "Kaveri" silicon.  The implementation includes a Linux kernel and associated kernel-level drivers, the HSA runtime, and the HSAIL finalizer.  The project includes a reference LLVM-based compiler which generates HSAIL and can extended to add additional languages that support HSAIL-based compute.  The project also includes tools for assembling and disassembling HSAIL and for compiling OpenCL kernels into HSAIL.  Finally, the project includes an approachable runtime layer called "OKRA" designed to minimize the time required to get started with HSA.
