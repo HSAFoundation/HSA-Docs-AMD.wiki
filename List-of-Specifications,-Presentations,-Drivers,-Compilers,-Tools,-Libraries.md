@@ -13,10 +13,10 @@ _**LLVM->HSAIL Reference Compiler**_
 HSAIL code generators for the popular LLVM compiler infrastructure.  Two compiler versions are available:
 
 * [HSAIL-HLC-Development] (https://github.com/HSAFoundation/HSAIL-HLC-Development) : LLVM-based high-level compiler (HLC) that generates HSAIL.  The Development version contains a lightweight patch set for the LLVM Compiler, including all source code.  This is recommended for developers who are adding HSAIL support to an existing programming language.
-* [HSAIL-HLC-Stable] (https://github.com/HSAFoundation/HSAIL-HLC-Stable) :  LLVM-based high-level-compiler (HLC) that generates HSAIL.  The Stable version includes optimizations, atomics, and is provided in binary form. This is recommended for programmers using C++AMP or CLOC who want to generate high-quality HSAIL code.
+* [HSAIL-HLC-Stable] (https://github.com/HSAFoundation/HSAIL-HLC-Stable) :  LLVM-based high-level-compiler (HLC) that generates HSAIL.  The Stable version includes optimizations and atomics, and is provided in binary form. This is recommended for programmers using C++AMP or CLOC who want to generate high-quality HSAIL code.
 
 _**Tools**_
-* [HSAIL Assembler / Disassembler] (TBD) : Assemble HSAIL text to HSAIL binary ("BRIG") or visa-versa.  Also includes library for compilers to create and manipulate HSAIL instructions.
+* [HSAIL Assembler / Disassembler] (TBD) : Assemble HSAIL text to HSAIL binary ("BRIG") or vice-versa.  Also includes a library for compilers to create and manipulate HSAIL instructions.
 * [OKRA Runtime Layer](https://github.com/HSAFoundation/Okra-Interface-to-HSA-Device) : Approachable runtime layer built on top of HSA Foundation Runtime.
 
 _**Programming Languages**_
