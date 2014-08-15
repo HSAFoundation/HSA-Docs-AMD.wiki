@@ -54,6 +54,7 @@ Building HSA example
 * cd CLOC/examples/hsa && make all && make test 
 
 Building OKRA examples
+* export  OKRA_DISABLE_FIX_HSAIL=1
 * cd CLOC/examples/okra && make all && make test
 
 Note : If the HSAIL_HLC_Stable is used for the higher level compiler. Run "make all CFLAGS=-DDUMMY_ARGS=1" instead of "make all".
