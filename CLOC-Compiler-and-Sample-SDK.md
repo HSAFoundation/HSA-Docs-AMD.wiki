@@ -31,12 +31,16 @@ The High Level Compiler generates HSAIL for OpenCL kernels. The HLC can generate
      2. HSAIL-HLC-Development - Vectors are converted to HSAIL Vectors - A float 16 is converted to kernarg_f32 arg[16].
 4. OpenCL Images are converted to HSAIL types Kernarg_rwimg or kernarg_roimg. The size of the image is 48 bytes and the alignment in the kernel argument buffer is 16 bytes.
 5. OpenCL Samplers are converted to Kernarg_samp. The size of the sampler is 32 bytes and alignment in the kernel argument buffer is 32 bytes.
+
+**Limitations**
+
+Note that certain features of OpenCL such as handling images, global offsets, global variables, pipes, printf require OpenCL runtime .
  
 **Extra arguments in HSAIL_HLC_Stable**
 
-**Dummy Arguments :** The OpenCL HLC/runtime handles global offsets and other features by always adding  six additional arguments at the beginning of the argument list. These size additional arguments are of type size_t and are set by the OpenCL runtime. The user must set the first three arguments to zero if he/she does not want to use global offsets in the calculation. 
+**1. Dummy Arguments :** The OpenCL HLC/runtime handles global offsets and other features by always adding  six additional arguments at the beginning of the argument list. These size additional arguments are of type size_t and are set by the OpenCL runtime. The user must set the first three arguments to zero if he/she does not want to use global offsets in the calculation. 
 
-**Vector Flattening :** Vectors such as float4 are flattened i.e they are broken down into 4 different arguments. Hence, the user must take care to pass 4 different arguments
+**2. Vector Flattening :** Vectors such as float4 are flattened i.e they are broken down into 4 different arguments. Hence, the user must take care to pass 4 different arguments
 
 
 ### CLOC Examples:
@@ -143,5 +147,3 @@ The complete C++ program for this sample can be seen in the SDK supplied along w
 ### Conclusions :
 
 This CLOC utility just illustrates the usage of HSA programs using OpenCL-like language to write the kernels. It also demonstrates that HSA is a standalone stack and does not require the runtime of any other language runtime (such as OpenCL runtime). One only needs to compile the kernel source into an HSAIL program. If one can write the HSAIL program directly, then one does not even need the device compiler.
-
-However, this simple utility cannot address all the features of OpenCL, such as handling images, global offsets, and global variables.  Supporting these features requires the OpenCL run-time.
