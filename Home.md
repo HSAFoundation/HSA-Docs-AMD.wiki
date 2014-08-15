@@ -21,7 +21,7 @@ The project is aimed at:
 * Programmers who want to leverage features of HSA such as shared-virtual-memory, platform atomics, user-level queues, and signals.
 
 ### Next steps:
-For an overall view of the different components of the project, see the list [here] (https://github.com/HSAFoundation/HSA-docs/wiki/Bill-of-Materials).
+For an overall view of the different components of the project, see the list [here] (https://github.com/HSAFoundation/HSA-Docs-AMD/wiki/List-of-Specifications,-Presentations,-Drivers,-Compilers,-Tools,-Libraries).
 
 For information regarding target platforms and installation instructions for the HSA drivers and user-mode libraries, see ["HSA Platforms & Installation"](https://github.com/HSAFoundation/HSA-docs/wiki/HSA-Platforms-&-Installation).
 
