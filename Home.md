@@ -2,8 +2,7 @@
 
 ### Introduction
 
-The HSA (Heterogeneous System Architecture) Foundation is a not-for-profit consortium of hardware and software vendors, IP providers, and academic institutions that is redefining how the system architecture can integrate CPUs, GPUs, DSPs, and accelerators to dramatically ease programming on heterogeneous computing devices.
-The group is building a heterogeneous compute software ecosystem built on open, royalty-free industry standards and open-source software.
+Heterogeneous System Architecture Foundation is a not-for-profit industry standards body focused on making it dramatically easier to program heterogeneous computing devices. The consortium comprises various software vendors, IP providers, and academic institutions and develops royalty-free standards and open-source software. 
 
 ### Specifications:
 The HSA Foundation recently ratified and released 3 specifications:
