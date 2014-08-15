@@ -26,7 +26,7 @@ _**Programming Languages**_
 _**Programming Languages - Under Development**_
 * [Java / Aparapi] (https://code.google.com/p/aparapi/wiki/SettingUpLinuxHSAMachineForAparapi) : Allows programs written in Java to be accelerated on the GPU.  Aparapi is a Java library that converts Java bytecode to HSAIL.
 * [Java / Sumatra] (https://wiki.openjdk.java.net/display/Sumatra/Main) :  Allows programs written in Java to be accelerated on the GPU. Sumatra is a modified JVM which generates HSAIL.
-* **OpenMP** : Initial GCC-based compiler for generating HSAIL for loops marked with OpenMP pragmas.
+* OpenMP : Initial GCC-based compiler for generating HSAIL for loops marked with OpenMP pragmas.
 
 _**Simulator**_
 * [HSA Simulator](https://github.com/HSAFoundation/HSAIL-Instruction-Set-Simulator) : A software simulator for HSA virtual machine that can run on any x86 CPU platform.  _[Note: Simulator update to 1.0P versions of specification is in-progress.]_
