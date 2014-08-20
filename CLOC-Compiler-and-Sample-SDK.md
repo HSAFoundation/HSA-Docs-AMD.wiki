@@ -147,3 +147,5 @@ The complete C++ program for this sample can be seen in the SDK supplied along w
 ### Conclusions :
 
 This CLOC utility just illustrates the usage of HSA programs using OpenCL-like language to write the kernels. It also demonstrates that HSA is a standalone stack and does not require the runtime of any other language runtime (such as OpenCL runtime). One only needs to compile the kernel source into an HSAIL program. If one can write the HSAIL program directly, then one does not even need the device compiler.
+
+OpenCL and the OpenCL logo are trademarks of Apple, Inc. and used by permission of Khronos.
