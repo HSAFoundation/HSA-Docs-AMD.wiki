@@ -7,7 +7,7 @@ Target versions should support AMD's HSA driver set and user-mode libraries, but
 <td>Characteristic</td><td>Target Version</td><td>Tested Version</td><td>dmidecode key</td>
 </tr>
 <tr>
-<td>Operating Systems</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td>Ubuntu 14.04 (Trusty Tahr)& Fedora 21</td><td></td>
+<td>Operating Systems</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td></td>
 </tr>
 <tr>
 <td>Mother board</td><td>Any ASUS A88X with FM2+ socket</td><td>ASUS A88X-PRO with FM2+ socket</td><td>baseboard-product-name</td>
