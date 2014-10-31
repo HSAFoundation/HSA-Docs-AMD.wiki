@@ -15,6 +15,12 @@ To obtain either of these images, log into the Docker public repository and exec
 
 `sudo docker search jedwards/ubuntu-hsa-v0.9-dev`
 
+If the images are available, use the 'docker pull' command to pull them to local repositories:
+
+`sudo docker pull jedwards/ubuntu-hsa-v0.9`
+
+`sudo docker pull jedwards/ubuntu-hsa-v0.9-dev`
+
 ## Running a HSA Docker container
 To run an HSA Docker container you must have a compatible [HSA driver set](https://github.com/HSAFoundation/HSA-Drivers-Linux-AMD) installed on the host where you will start the Docker image and a properly configured /dev/kfd device. Start either of the images with the following commands:
 
@@ -22,4 +28,4 @@ To run an HSA Docker container you must have a compatible [HSA driver set](https
 
 `sudo docker run --device /dev/kfd -i -t jedwards/ubuntu-hsa-v0.9-dev /bin/bash`
 
-This will start a Docker container and place the user in a bash shell that has access to the pre-configured HSA software components. The '--device /dev/kfd' option exposes the HSA device to the docker container.
+This will start a Docker container and place the user in a bash shell that has access to the pre-configured HSA software components. The '--device /dev/kfd' option exposes the HSA device to the docker container. You can also use the --privileged to get access to all system devices (the --privileged option is also supported on older docker versions).
