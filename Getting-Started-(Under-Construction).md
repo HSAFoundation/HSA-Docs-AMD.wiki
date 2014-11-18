@@ -80,15 +80,33 @@ Currently, we support the compilation of OpenCL kernels to HSAIL and C++ AMP pro
 The HSAIL-HLC-Stable generates code that is both AMD and OpenCL specific. The github project HSAIL-HLC-Development converts stock llvmir without any AMD or OpenCL metadata.
 ```
 
+###Compile and install libHSAIL
+C++AMP for HSA depends on libHSAIL to finalize HSAIL kernels. libHSAIL has no binary packages so you have to build it manually. Make sure you have the following packages installed beforehand:
+* g++
+* libstdc++-4.8-dev
+* libdwarf-dev
+* libelf-dev
+* libtinfo-dev
+1. Download libHSAIL at [https://github.com/HSAFoundation/HSAIL-Tools/]: `git clone https://github.com/HSAFoundation/HSAIL-Tools.git`
+1. Follow the instructions at [https://github.com/HSAFoundation/HSAIL-Tools/] to build libHSAIL properly. You will need to download LLVM 3.2 and built it beforehand. Please notice it is NOT recommended to use LLVM 3.3 or above to build libHSAIL. Use the following command to build libHSAIL required for C++AMP: `make -j LLVM_SRC=llvm32 LLVM_BUILD=llvm32/build _OPT=1 _M64=1`
+
+```
+Copy built libhsail.a to /opt/hsa/lib: sudo cp libhsail.a /opt/hsa/lib
+Copy libHSAIL headers to /opt/hsa/include:
+```
+
 ## Compiling OpenCL Kernels using CLOC
 1. Download the CLOC tool : `git clone https://github.com/HSAFoundation/CLOC`
 1. `sudo cp CLOC/bin/* /opt/amd/bin`
 1. `export PATH+=/opt/amd/bin`
-1. Running vector_copy example
+1. Running vector_copy example -
 ```
 cd CLOC/example/hsa
-make all
+make all CFLAGS=-DDUMMY_ARGS=1
 make test
 ```
+1. Make sure to check out SNACK and okra examples in CLOC/examples
 
 ## Compiling C++ AMP Programs
+The complete instructions are in [here](https://bitbucket.org/multicoreware/cppamp-driver-ng/wiki/HSA%20Support%20Status)
+
