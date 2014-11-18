@@ -81,18 +81,21 @@ The HSAIL-HLC-Stable generates code that is both AMD and OpenCL specific. The gi
 ```
 
 ###Compile and install libHSAIL
-C++AMP for HSA depends on libHSAIL to finalize HSAIL kernels. libHSAIL has no binary packages so you have to build it manually. Make sure you have the following packages installed beforehand:
+libHSAIL is a library for parsing, assembling, and disassembling HSAIL. libHSAIL has no binary packages so you have to build it manually. Make sure you have the following packages installed beforehand:
 * g++
 * libstdc++-4.8-dev
 * libdwarf-dev
 * libelf-dev
 * libtinfo-dev
-1. Download libHSAIL at [https://github.com/HSAFoundation/HSAIL-Tools/]: `git clone https://github.com/HSAFoundation/HSAIL-Tools.git`
-1. Follow the instructions at [https://github.com/HSAFoundation/HSAIL-Tools/] to build libHSAIL properly. You will need to download LLVM 3.2 and built it beforehand. Please notice it is NOT recommended to use LLVM 3.3 or above to build libHSAIL. Use the following command to build libHSAIL required for C++AMP: `make -j LLVM_SRC=llvm32 LLVM_BUILD=llvm32/build _OPT=1 _M64=1`
 
+1. Download libHSAIL at [https://github.com/HSAFoundation/HSAIL-Tools/]: `git clone https://github.com/HSAFoundation/HSAIL-Tools.git`
+1. Follow the instructions at [https://github.com/HSAFoundation/HSAIL-Tools/] to build libHSAIL properly. You will need to download LLVM 3.2 and built it beforehand. Please notice it is NOT recommended to use LLVM 3.3 or above to build libHSAIL. Use the following commands to build libHSAIL and install libhsail : 
 ```
-Copy built libhsail.a to /opt/hsa/lib: sudo cp libhsail.a /opt/hsa/lib
-Copy libHSAIL headers to /opt/hsa/include:
+sudo apt-get install llvm
+make -j LLVM_CONFIG=/usr/bin/llvm-config LLVM_BUILD=llvm32/build _OPT=1 _M64=1`
+sudo cp libhsail.a /opt/hsa/lib
+sudo cp libHSAIL/libHSAIL/*.h* /opt/hsa/include
+sudo cp libHSAIL/libHSAIL/generated/*.h* /opt/hsa/include
 ```
 
 ## Compiling OpenCL Kernels using CLOC
