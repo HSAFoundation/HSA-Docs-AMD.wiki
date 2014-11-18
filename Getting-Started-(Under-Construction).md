@@ -108,5 +108,5 @@ make test
 1. Make sure to check out SNACK and okra examples in CLOC/examples
 
 ## Compiling C++ AMP Programs
-The complete instructions are in [here](https://bitbucket.org/multicoreware/cppamp-driver-ng/wiki/HSA%20Support%20Status)
+The complete instructions are in [here](https://bitbucket.org/multicoreware/cppamp-driver-ng/wiki/HSA%20Support%20Status). 
 
