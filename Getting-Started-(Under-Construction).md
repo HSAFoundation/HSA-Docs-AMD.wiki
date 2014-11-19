@@ -1,7 +1,7 @@
 ## Table of Contents
 [Target Platforms] (#Target Platform)
 
-[Setting up HSA Runtime] (#Setting up HSA Runtime)
+[Setting up HSA Runtime] (#runtime)
 ## Target Platforms
 
 Target versions should support AMD's HSA driver set and user-mode libraries, but have not been verified and are not officially supported. Extensive testing of the HSA software stack has been performed on the Tested Version.
@@ -52,7 +52,7 @@ Valid GPU ID is detected:...................Yes
 
 Can run HSA.................................YES
 ```
-
+<a name="runtime"/>
 ##Setting up HSA Runtime
 1. Download HSA Runtime at: [https://github.com/HSAFoundation/HSA-Runtime-AMD]: `git clone https://github.com/HSAFoundation/HSA-Runtime-AMD.git`
 1. For Ubuntu users : `cd HSA-Runtime-AMD/ubuntu; dpkg -i hsa-runtime_0.9_amd64.deb`
