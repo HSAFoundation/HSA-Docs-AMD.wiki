@@ -1,5 +1,6 @@
 ## Table of Contents
 [Target Platforms] (#Target Platform)
+
 [Setting up HSA Runtime] (#Setting up HSA Runtime)
 ## Target Platforms
 
