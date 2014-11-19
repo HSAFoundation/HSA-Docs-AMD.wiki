@@ -1,4 +1,30 @@
+## Target Platforms
 
+Target versions should support AMD's HSA driver set and user-mode libraries, but have not been verified and are not officially supported. Extensive testing of the HSA software stack has been performed on the Tested Version.
+
+<table>
+<tr>
+<td>Characteristic</td><td>Target Version</td><td>Tested Version</td><td>dmidecode key</td>
+</tr>
+<tr>
+<td>Operating Systems</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td></td>
+</tr>
+<tr>
+<td>Mother board</td><td>Any ASUS A88X with FM2+ socket</td><td>ASUS A88X-PRO with FM2+ socket</td><td>baseboard-product-name</td>
+</tr>
+<tr>
+<td>APU </td><td>Any AMD 7000 series APU</td><td> AMD A10-7850 APU with Radeon(TM) R7 Graphics</td><td>processor-version</td>
+</tr>
+<tr>
+<td>System BIOS</td><td>Latest version available*</td><td> 0904 or greater</td><td>bios-version</td>
+</tr>
+</table>
+
+*Note that some System BIOS versions may not support HSA topology information, and will not support HSA device detection.
+
+Use the dmidecode command with the -s option and the appropriate key to determine the targeted platform characteristic. For example 'dmidecode -s bios-version' will display the current system bios.
+
+In addition to the above requirements, no discrete GPU can be installed in the system.
 # Installing Drivers and Runtime
 ## Setting up Ubuntu and HSA Linux driver
 1. (VERY IMPORTANT) Uninstall AMD Catalyst Driver before doing any steps below! Not even OpenCL 2.0 driver from AMD (14.41)!
