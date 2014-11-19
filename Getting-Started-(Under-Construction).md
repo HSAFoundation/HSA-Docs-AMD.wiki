@@ -1,3 +1,6 @@
+## Table of Contents
+[Target Platforms] (#Target Platform)
+[Setting up HSA Runtime] (#Setting up HSA Runtime)
 ## Target Platforms
 
 Target versions should support AMD's HSA driver set and user-mode libraries, but have not been verified and are not officially supported. Extensive testing of the HSA software stack has been performed on the Tested Version.
@@ -138,4 +141,3 @@ make test
 
 ## Compiling C++ AMP Programs
 The complete instructions are in [here](https://bitbucket.org/multicoreware/cppamp-driver-ng/wiki/HSA%20Support%20Status). 
-
