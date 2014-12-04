@@ -28,7 +28,7 @@ In addition to the above requirements, no discrete GPU can be installed in the s
 
 ## Application support
 
-The HSA software stack supports 64 bit applications running on 64 bit versions of the targeted operating systems. The 32 bit runtime libraries are provided but are not supported.
+The HSA software stack supports 64 bit applications running on 64 bit versions of the targeted operating systems. The 32 bit runtime libraries are provided for experimentation, but are not supported.
  
 ## Installation Overview
 
