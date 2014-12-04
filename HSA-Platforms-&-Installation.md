@@ -26,6 +26,10 @@ Use the dmidecode command with the -s option and the appropriate key to determin
 
 In addition to the above requirements, no discrete GPU can be installed in the system.
 
+## Application support
+
+The HSA software stack supports 64 bit applications running on 64 bit versions of the targeted operating systems. The 32 bit runtime libraries are provided but are not supported.
+ 
 ## Installation Overview
 
 Installation of the HSA software stack on a target platform consists of the following steps:
