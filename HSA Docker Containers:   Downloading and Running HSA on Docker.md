@@ -29,3 +29,9 @@ To run an HSA Docker container you must have a compatible [HSA driver set](https
 `sudo docker run --device /dev/kfd -i -t jedwards/ubuntu-hsa-v1.0-dev /bin/bash`
 
 This will start a Docker container and place the user in a bash shell that has access to the pre-configured HSA software components. The '--device /dev/kfd' option exposes the HSA device to the docker container. You can also use the --privileged to get access to all system devices (the --privileged option is also supported on older docker versions).
+
+## Previous versions of HSA Docker containers
+The v0.9 version of the HSA runtime is still available in the following docker containers:
+
+* jedwards/ubuntu-hsa-v0.9
+* jedwards/ubuntu-hsa-v0.9-dev
