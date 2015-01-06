@@ -9,7 +9,7 @@ The HSA Foundation recently ratified and released 3 specifications:
 
 1. **HSA Platform System Architecture Specification**: Defines the requirements for shared virtual memory, platform coherency, signaling, queuing mechanics and packet formats, context switching, and the HSA memory model.
 2. **HSA Programmer’s Reference Manual**: Contains the HSAIL Virtual ISA and Programming Model, Compiler Writer’s Guide, and **BRIG** (the "HSAIL" compiler intermediate language) object format. 
-3. **HSA Runtime Programmer’s Reference Manual**: Defines the APIs in the HSA Runtime used for tasks cuh as initialization and device discovery, queue creation, and memory management.
+3. **HSA Runtime Programmer’s Reference Manual**: Defines the APIs in the HSA Runtime used for tasks such as initialization and device discovery, queue creation, and memory management.
 These specifications are at the "1.0 Provisional" Level and are available from the HSA Foundation web site here (http://www.hsafoundation.com/standards/).
 
 ### Initial Implementation
