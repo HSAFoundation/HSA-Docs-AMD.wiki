@@ -15,6 +15,21 @@ These specifications are at the "1.0 Provisional" Level and are available from t
 ### Initial Implementation
 The project provides an initial implementation of the HSA specifications on the AMD "Kaveri" silicon.  The implementation includes a Linux kernel and associated kernel-level drivers, the HSA runtime, and the HSAIL finalizer.  The project includes a reference LLVM-based compiler which generates HSAIL and can extended to add additional languages that support HSAIL-based compute.  The project also includes tools for assembling and disassembling HSAIL and for compiling OpenCL kernels into HSAIL.  Finally, the project includes an approachable runtime layer called "OKRA" designed to minimize the time required to get started with HSA.
 
+The project provides an initial implementation of the HSA specifications on the AMD "Kaveri" silicon. The implementation includes:
+
+* A Linux kernel and associated kernel-level drivers
+* HSA runtime
+* HSAIL finalizer
+
+The project includes:
+
+* a reference LLVM-based compiler that generates HSAIL* 
+* Tools for assembling and disassembling HSAIL 
+* Tools for compiling OpenCL kernels into HSAIL. 
+* An approachable runtime layer("OKRA") that minimizes the time required to get started with HSA.
+
+*Compiler can extended to add additional languages that support HSAIL-based compute.
+
 ### Who should use this project?
 The project is aimed at:
 * Compiler and language developers who want to add parallel acceleration to a high-level language.
