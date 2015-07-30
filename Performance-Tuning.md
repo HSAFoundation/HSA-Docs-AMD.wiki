@@ -6,7 +6,7 @@ For detailed instructions on how to install and use the HSA Profiler, here's a l
 
 
 # Tuning Strategies, Suggestions, and Tips
-## Experiment with the two different memory coherency types
+## Experiment with different memory coherency types (Kaveri-only)
 On Kaveri architectures, one performance tuning knob to try is to change the memory coherency type for the application.  To accomplish this, the runtime exposes the hsa_amd_coherency_set_type() function, which can set an agent to use either of the following values:  
 * HSA_AMD_COHERENCY_TYPE_COHERENT
 * HSA_AMD_COHERENCY_TYPE_NONCOHERENT 
