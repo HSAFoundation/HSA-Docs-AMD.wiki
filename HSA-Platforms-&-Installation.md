@@ -7,16 +7,16 @@ Target versions should support AMD's HSA driver set and user-mode libraries, but
 <td>Characteristic</td><td>Target Version</td><td>Tested Version</td><td>dmidecode key</td>
 </tr>
 <tr>
-<td>Operating Systems</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21</td><td></td>
+<td>Operating Systems</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21 (on specified releases)</td><td>Ubuntu 14.04 (Trusty Tahr) & Fedora 21 (on specified releases)</td><td></td>
 </tr>
 <tr>
-<td>Mother board</td><td>Any ASUS A88X with FM2+ socket</td><td>ASUS A88X-PRO with FM2+ socket</td><td>baseboard-product-name</td>
+<td>Mother board</td><td>Any supporting Kaveri or Carrizo chipsets</td><td>ASUS A88X-PRO with FM2+ socket (KV) LCL Series (CZ)</td><td>baseboard-product-name</td>
 </tr>
 <tr>
-<td>APU </td><td>Any AMD 7000 series APU</td><td> AMD A10-7850 APU with Radeon(TM) R7 Graphics</td><td>processor-version</td>
+<td>APU </td><td>KV & CZ APUs</td><td> AMD A10-7850 APU (KV) & AMD FX-8800P (CZ), both with Radeon(TM) R7 Graphics </td><td>processor-version</td>
 </tr>
 <tr>
-<td>System BIOS</td><td>Latest version available*</td><td> 0904 or greater</td><td>bios-version</td>
+<td>System BIOS</td><td>Latest version available*</td><td> 0904 or greater (KV), 5.011 (CZ)</td><td>bios-version</td>
 </tr>
 </table>
 
